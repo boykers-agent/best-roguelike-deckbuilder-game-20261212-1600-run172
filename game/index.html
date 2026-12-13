@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tidebound Cartographer — a roguelike deckbuilder</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="sea"></div>
+<div id="app">
+  <header id="topbar">
+    <div id="brand"><span id="brand-mark">🧭</span><div><h1>TIDEBOUND CARTOGRAPHER</h1><p>chart the drowned atlas · draft · fight · sail home</p></div></div>
+    <div id="hud"></div>
+    <div id="topbtns">
+      <button id="btn-deck" title="View your deck">🂠 Deck <b id="deck-count">10</b></button>
+      <button id="btn-map" title="View the chart">🗺 Chart</button>
+      <button id="btn-sound" title="Toggle sound">🔊</button>
+      <button id="btn-help" title="How to play">?</button>
+    </div>
+  </header>
+  <main id="stage"></main>
+  <footer id="ticker"></footer>
+</div>
+<div id="overlay" hidden></div>
+<div id="floaters"></div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
